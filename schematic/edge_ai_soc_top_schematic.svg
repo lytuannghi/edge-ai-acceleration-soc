@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 860" width="1320" height="860" style="background:#090d16; font-family:'Consolas','Courier New',monospace;">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#131c2e" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arr_CLK_RST" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arr_BUS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr_IO_DATA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arr_STATUS_IRQ" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c084fc"/>
+    </marker>
+    <marker id="arr_NET" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1320" height="860" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1288" height="828" rx="10" fill="#0d1321" fill-opacity="0.92" stroke="#1e293b" stroke-width="2"/>
+  <rect x="28" y="26" width="1264" height="74" rx="6" fill="#111a2e" stroke="#25334d" stroke-width="1.5"/>
+  <text x="46" y="54" fill="#38bdf8" font-size="18" font-weight="bold">RTL SCHEMATIC: edge_ai_soc_top</text>
+  <text x="46" y="79" fill="#94a3b8" font-size="12">edge-ai-acceleration-soc | Source: rtl/edge_ai_soc_top.v | Instances: 11 (11 total) | Ports: 4 in / 5 out | Params: Default Params</text>
+  <rect x="220" y="114" width="880" height="646" rx="8" fill="#0b101b" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="232" y="132" fill="#64748b" font-size="11" font-weight="bold">MODULE BOUNDARY: edge_ai_soc_top</text>
+  <path d="M 515 545 L 537 545 L 537 545 L 826 545" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="530" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="540" fill="#93c5fd" font-size="9" text-anchor="middle">6x (gpio_paddr..)</text>
+  <path d="M 515 559 L 545 559 L 545 441 L 826 441" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="485" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="495" fill="#93c5fd" font-size="9" text-anchor="middle">6x (spi_paddr..)</text>
+  <path d="M 515 573 L 553 573 L 553 691 L 561 691" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="488" y="617" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="540" y="627" fill="#93c5fd" font-size="9" text-anchor="middle">6x (timer_paddr..)</text>
+  <path d="M 515 587 L 561 587 L 561 351 L 826 351" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="454" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="464" fill="#93c5fd" font-size="9" text-anchor="middle">6x (uart_paddr..)</text>
+  <path d="M 515 427 L 569 427 L 569 191 L 561 191" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="488" y="294" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="540" y="304" fill="#93c5fd" font-size="9" text-anchor="middle">7x (data_addr..)</text>
+  <path d="M 515 441 L 537 441 L 537 559 L 561 559" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="488" y="485" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="540" y="495" fill="#93c5fd" font-size="9" text-anchor="middle">7x (npu_paddr..)</text>
+  <path d="M 515 455 L 545 455 L 545 455 L 561 455" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="488" y="440" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="540" y="450" fill="#93c5fd" font-size="9" text-anchor="middle">6x (sram_addr..)</text>
+  <path d="M 515 351 L 553 351 L 553 587 L 826 587" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="454" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="464" fill="#93c5fd" font-size="9" text-anchor="middle">3x (gpio_dir..)</text>
+  <path d="M 515 309 L 561 309 L 561 427 L 826 427" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="353" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="363" fill="#93c5fd" font-size="9" text-anchor="middle">4x (spi_cs_n..)</text>
+  <path d="M 515 323 L 569 323 L 569 323 L 826 323" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="620" y="308" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="672" y="318" fill="#93c5fd" font-size="9" text-anchor="middle">2x (uart_rx..)</text>
+  <rect x="34" y="209" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="198" y="224" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pad_clk</text>
+  <line x1="206" y1="220" x2="220" y2="220" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="220" cy="220" r="3.2" fill="#fbbf24"/>
+  <path d="M 220 220 L 238 220 L 238 307 L 297 307" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="34" y="359" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="198" y="374" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pad_rst_n</text>
+  <line x1="206" y1="370" x2="220" y2="370" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="220" cy="370" r="3.2" fill="#fbbf24"/>
+  <path d="M 220 370 L 246 370 L 246 321 L 297 321" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="34" y="509" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="524" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pad_uart_rx</text>
+  <line x1="206" y1="520" x2="220" y2="520" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="520" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 520 L 254 520 L 254 335 L 297 335" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="659" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="674" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pad_spi_miso</text>
+  <line x1="206" y1="670" x2="220" y2="670" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="670" r="3.2" fill="#34d399"/>
+  <path d="M 220 670 L 262 670 L 262 349 L 297 349" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="194" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="209" fill="#e2e8f0" font-size="10.5" font-weight="bold">pad_uart_tx</text>
+  <line x1="1100" y1="205" x2="1114" y2="205" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="205" r="3.2" fill="#38bdf8"/>
+  <path d="M 515 309 L 1082 309 L 1082 205 L 1096 205" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="314" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="329" fill="#e2e8f0" font-size="10.5" font-weight="bold">pad_spi_sck</text>
+  <line x1="1100" y1="325" x2="1114" y2="325" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="325" r="3.2" fill="#34d399"/>
+  <path d="M 515 323 L 1074 323 L 1074 325 L 1096 325" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="434" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="449" fill="#e2e8f0" font-size="10.5" font-weight="bold">pad_spi_mosi</text>
+  <line x1="1100" y1="445" x2="1114" y2="445" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="445" r="3.2" fill="#34d399"/>
+  <path d="M 515 337 L 1066 337 L 1066 445 L 1096 445" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="554" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="569" fill="#e2e8f0" font-size="10.5" font-weight="bold">pad_spi_cs_n</text>
+  <line x1="1100" y1="565" x2="1114" y2="565" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="565" r="3.2" fill="#34d399"/>
+  <path d="M 515 351 L 1058 351 L 1058 565 L 1096 565" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="674" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="689" fill="#e2e8f0" font-size="10.5" font-weight="bold">pad_gpio[16]</text>
+  <line x1="1100" y1="685" x2="1114" y2="685" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="689" x2="1110" y2="681" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="685" r="3.2" fill="#34d399"/>
+  <path d="M 515 309 L 1050 309 L 1050 685 L 1096 685" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="300" y="279" width="215" height="96" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="300" y="279" width="215" height="24" rx="7" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="407" y="295" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">u_padring</text>
+  <text x="407" y="321" fill="#f8fafc" font-size="11.5" text-anchor="middle">chip_padring</text>
+  <text x="407" y="340" fill="#94a3b8" font-size="10" text-anchor="middle">20 ports bound</text>
+  <text x="407" y="357" fill="#64748b" font-size="9.5" text-anchor="middle">pad_clk, pad_rst_n, pad_ua..</text>
+  <rect x="300" y="397" width="215" height="96" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="300" y="397" width="215" height="24" rx="7" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="407" y="413" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">u_crossbar</text>
+  <text x="407" y="439" fill="#f8fafc" font-size="11.5" text-anchor="middle">axi_crossbar</text>
+  <text x="407" y="458" fill="#94a3b8" font-size="10" text-anchor="middle">31 ports bound</text>
+  <text x="407" y="475" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, cpu_req</text>
+  <rect x="300" y="515" width="215" height="96" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="300" y="515" width="215" height="24" rx="7" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="407" y="531" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">u_apb</text>
+  <text x="407" y="557" fill="#f8fafc" font-size="11.5" text-anchor="middle">apb_bridge</text>
+  <text x="407" y="576" fill="#94a3b8" font-size="10" text-anchor="middle">32 ports bound</text>
+  <text x="407" y="593" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, apb_req</text>
+  <rect x="565" y="161" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="161" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="177" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_cpu</text>
+  <text x="672" y="203" fill="#f8fafc" font-size="11.5" text-anchor="middle">riscv_core</text>
+  <text x="672" y="222" fill="#94a3b8" font-size="10" text-anchor="middle">12 ports bound</text>
+  <text x="672" y="239" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, instr_addr</text>
+  <rect x="565" y="279" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="279" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="295" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_rom</text>
+  <text x="672" y="321" fill="#f8fafc" font-size="11.5" text-anchor="middle">boot_rom</text>
+  <text x="672" y="340" fill="#94a3b8" font-size="10" text-anchor="middle">4 ports bound</text>
+  <text x="672" y="357" fill="#64748b" font-size="9.5" text-anchor="middle">clk, cs, addr</text>
+  <rect x="565" y="397" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="397" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="413" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_sram</text>
+  <text x="672" y="439" fill="#f8fafc" font-size="11.5" text-anchor="middle">system_sram</text>
+  <text x="672" y="458" fill="#94a3b8" font-size="10" text-anchor="middle">7 ports bound</text>
+  <text x="672" y="475" fill="#64748b" font-size="9.5" text-anchor="middle">clk, cs, wr_en</text>
+  <rect x="565" y="515" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="515" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="531" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_npu</text>
+  <text x="672" y="557" fill="#f8fafc" font-size="11.5" text-anchor="middle">npu_top</text>
+  <text x="672" y="576" fill="#94a3b8" font-size="10" text-anchor="middle">10 ports bound</text>
+  <text x="672" y="593" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, psel</text>
+  <rect x="565" y="633" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="633" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="649" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_timer</text>
+  <text x="672" y="675" fill="#f8fafc" font-size="11.5" text-anchor="middle">timer_32bit</text>
+  <text x="672" y="694" fill="#94a3b8" font-size="10" text-anchor="middle">9 ports bound</text>
+  <text x="672" y="711" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, psel</text>
+  <rect x="830" y="279" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="279" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="295" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_uart</text>
+  <text x="937" y="321" fill="#f8fafc" font-size="11.5" text-anchor="middle">uart_controller</text>
+  <text x="937" y="340" fill="#94a3b8" font-size="10" text-anchor="middle">11 ports bound</text>
+  <text x="937" y="357" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, psel</text>
+  <rect x="830" y="397" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="397" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="413" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_spi</text>
+  <text x="937" y="439" fill="#f8fafc" font-size="11.5" text-anchor="middle">spi_master</text>
+  <text x="937" y="458" fill="#94a3b8" font-size="10" text-anchor="middle">12 ports bound</text>
+  <text x="937" y="475" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, psel</text>
+  <rect x="830" y="515" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="515" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="531" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_gpio</text>
+  <text x="937" y="557" fill="#f8fafc" font-size="11.5" text-anchor="middle">gpio_controller</text>
+  <text x="937" y="576" fill="#94a3b8" font-size="10" text-anchor="middle">11 ports bound</text>
+  <text x="937" y="593" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, psel</text>
+  <rect x="28" y="800" width="1264" height="32" rx="5" fill="#111a2e" stroke="#1e293b"/>
+  <line x1="48" y1="816" x2="72" y2="816" stroke="#fbbf24" stroke-width="3"/>
+  <text x="80" y="820" fill="#cbd5e1" font-size="11">Clock / Reset</text>
+  <line x1="268" y1="816" x2="292" y2="816" stroke="#38bdf8" stroke-width="3"/>
+  <text x="300" y="820" fill="#cbd5e1" font-size="11">Host Bus (APB/AXI)</text>
+  <line x1="488" y1="816" x2="512" y2="816" stroke="#34d399" stroke-width="3"/>
+  <text x="520" y="820" fill="#cbd5e1" font-size="11">Datapath / PHY I/O</text>
+  <line x1="708" y1="816" x2="732" y2="816" stroke="#c084fc" stroke-width="3"/>
+  <text x="740" y="820" fill="#cbd5e1" font-size="11">Interrupt / Status</text>
+  <text x="1272" y="820" fill="#64748b" font-size="11" text-anchor="end">SkyWater 130nm ASIC Schematic Flow</text>
+</svg>

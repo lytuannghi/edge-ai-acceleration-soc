@@ -229,6 +229,41 @@ klayout layout/gds/edge_ai_soc_top.gds
 
 ---
 
+---
+
+<!-- ASIC-COLLATERAL-START -->
+## Schematics, Physical Layout & Full-Flow Collateral
+
+[![ASIC CI](https://github.com/lytuannghi/edge-ai-acceleration-soc/actions/workflows/asic_ci.yml/badge.svg)](https://github.com/lytuannghi/edge-ai-acceleration-soc/actions/workflows/asic_ci.yml)
+
+### Full-Flow Engineering Scorecard
+
+| Domain | Verified Artifact | Measured Metric / Verdict |
+| :--- | :--- | :--- |
+| **Verilog-2005 RTL & Lint** | `rtl/` & [`syn/analyze_rtl.py`](syn/analyze_rtl.py) | **18 modules / 1420 LOC** (0 `-Wall` warnings) |
+| **Hierarchical Schematic & SPICE** | [`schematic/edge_ai_soc_top_schematic.svg`](schematic/edge_ai_soc_top_schematic.svg) & [`schematic/spice/edge_ai_soc_top_structural.spice`](schematic/spice/edge_ai_soc_top_structural.spice) | **SVG + Draw.io + `.SUBCKT` Netlist** (`9` I/O pins) |
+| **Physical GDSII & LEF/DEF** | [`layout/gds/edge_ai_soc_top.gds`](layout/gds/edge_ai_soc_top.gds) & [`layout/lef/edge_ai_soc_top.lef`](layout/lef/edge_ai_soc_top.lef) | **`530.00 um x 530.00 um`** (27,712 polygons, 33 `TEXT` labels) |
+| **Geometric DRC Signoff** | `verify_gds_drc.py` | **PASSED (0 Violations)** across Sky130 layers |
+| **Schematic-vs-Layout LVS Audit** | `verify_lvs.py` | **PASSED (`9 / 9 (100.0%)` pin match)** |
+| **One-Command Regression** | [`scripts/run_full_flow.py`](scripts/run_full_flow.py) | Automated CI via [`.github/workflows/asic_ci.yml`](.github/workflows/asic_ci.yml) |
+
+### Architecture Schematic (Auto-Extracted from RTL)
+
+![edge_ai_soc_top Architecture Schematic](schematic/edge_ai_soc_top_schematic.svg)
+
+### SkyWater 130nm Physical Layout Preview (Rendered from GDSII)
+
+![edge_ai_soc_top Sky130 GDSII Layout](layout/preview/edge_ai_soc_top_layout.png)
+
+### Full-Flow Local Reproduction
+
+```bash
+python scripts/run_full_flow.py
+```
+<!-- ASIC-COLLATERAL-END -->
+
+---
+
 ## License
 
 This project is licensed under the MIT License. Open for academic research, education, and commercial ASIC integration.
